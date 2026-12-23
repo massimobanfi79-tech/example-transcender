@@ -23,7 +23,7 @@ When an example enters the context, two measured biases are triggered automatica
 | Bias | Mechanism | Source |
 |---|---|---|
 | **Copy bias** | The model copies the answers from the examples instead of learning the underlying pattern | arXiv 2410.01288 (Ali, Wolf, Titov) |
-| **Anchoring bias** | Initial information disproportionately influences judgment — confirmed on GPT-4, Claude, Gemini | arXiv 2412.06593 / ScienceDirect S2214635024000868 |
+| **Anchoring bias** | Initial information disproportionately influences judgment — reported for GPT-4, Claude 2, Gemini | arXiv 2412.06593 / ScienceDirect S2214635024000868 |
 | **Overfitting to demonstrations** | The output mimics the examples too closely, failure to generalize | Common prompting guidance (no verified source) |
 
 ### The finding that changes everything
